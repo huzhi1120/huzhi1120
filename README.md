@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm huzhi1120 👋
 
-<!--
-**huzhi1120/huzhi1120** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+你好，我是 huzhi1120。
 
-Here are some ideas to get you started:
+- 🔭 正在探索 AI 工具与自动化工作流
+- 🎬 对 AI 视频与创意内容感兴趣
+- 🌱 持续学习中，边学边做
+- 💬 欢迎交流
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About
+
+Exploring AI tools, automation, and creative projects.
+Learning by building — one project at a time.
